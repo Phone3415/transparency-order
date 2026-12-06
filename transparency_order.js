@@ -161,7 +161,8 @@ Plugin.register('transparency_order', {
 		'This plugin draws contents before the transparent cubes around them. Transparent cubes are found from their texture ' +
 		'(semi transparent pixels) or from names such as *glass*, *window* or *ice*. Cubes named *liquid*, *glow*, *inner*, ' +
 		'*potion*, *contents* or *fill*, and cubes that lie inside a transparent cube, are drawn first.\n\n' +
-		'Use **View > Transparency Order** to turn it on or off. Cubes with a manual render order are left alone.',
+		'Use **View > Transparency Order** to turn it on or off. Cubes with a manual render order are left alone.\n\n' +
+		'## AI usage\nThis plugin was developed with an AI coding assistant (Claude). It does not use AI at runtime and has no AI-generated images.',
 	tags: ['Rendering', 'Utility'],
 	version: '1.0.0',
 	min_version: '4.8.0',
